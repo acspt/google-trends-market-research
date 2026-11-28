@@ -116,7 +116,7 @@ Study folder/
 
 ### In each workbook
 
-- Import the CSV, do the classification required in the Data sheet (topics and queries), read the analysis sheets and answer the questions in the Conclusions sheet, following each workbook's step-by-step guide. The questions are numbered from 1: 9 in the time workbook, 5 in the region workbook, 11 in the topics workbook and 8 in the queries workbook, plus the extraction record and the summary (full list in [CONCLUSIONS_QUESTIONS.md](CONCLUSIONS_QUESTIONS.md)).
+- Import the CSV, do the classification required in the Data sheet (topics and queries), read the analysis sheets and answer the questions in the Conclusions sheet, following each workbook's step-by-step guide. The questions are numbered from 1: 9 in the time workbook, 5 in the region workbook, 11 in the topics workbook and 8 in the queries workbook, plus the extraction record and the summary (full list in [QUESTIONS.md](QUESTIONS.md)).
 - In row 3 of the Conclusions sheet (filters), always write the **period** used.
 - If a sheet does not apply to the period (e.g. Seasonality or Forecast with less than 2 years), write "not applicable to the period" and explain why.
 - As the workbooks only contain the company, the Comparison sheet of the time and region workbooks does not apply: write "not applicable" in that row of the Conclusions sheet. To compare the company with its competitors, follow the [comparison guide](guides/Guide_Comparison.md) and use the workbooks in [workbooks/Example/Comparison](workbooks/Example/Comparison).

@@ -1,6 +1,6 @@
 # Google Trends: comparing several terms
 
-*Step-by-step guide for comparing up to 5 terms (brands, products, competitors) with the workbooks in [workbooks/Example/Comparison](../workbooks/Example/Comparison).*
+*Step-by-step guide for comparing up to 5 terms (any terms, related in meaning or not: brands, products, competitors, themes or concepts) with the workbooks in [workbooks/Example/Comparison](../workbooks/Example/Comparison).*
 
 ## Aim
 
@@ -32,7 +32,7 @@ The four example workbooks are completed (Portugal, past 5 years, extractions on
 ## Step 1. Question and terms
 
 - Write the marketing question with the terms to compare (e.g. in which regions is our brand stronger than the main competitor?).
-- Choose **2 to 5 terms of the same type**: brands with brands (all as "Company" topics), products with products. Google Trends allows up to 8, but the workbooks analyse up to 5.
+- Choose **2 to 5 terms**. They can be any terms, related in meaning or not (e.g. two brands, two products, or a brand and a theme). Shares are easiest to read when the terms are of the same type: brands with brands (all as "Company" topics), products with products. Google Trends allows up to 8, but the workbooks analyse up to 5.
 - Prefer topics to search terms; if a term has no topic, say so in the limitations.
 - Choose the terms with data: the competitors that appear in the related topics and queries (Topics_Top, Queries_Top) are good candidates.
 

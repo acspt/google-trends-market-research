@@ -1,9 +1,12 @@
 # Google Trends as a market research tool
 
+> [!TIP]
+> **What can you find out with this framework?** See the [33 questions the workbooks help you answer](QUESTIONS.md): trend, seasonality, regions, related topics and keywords, for one term or several.
+
 A practical framework for market research with Google Trends **for a period of your choice**, for academic and professional use (researchers, analysts and marketing professionals). It is organised in two paths:
 
 - **Analyse a term:** study one brand, product or subject in depth (interest over time, by region, related topics and related queries).
-- **Compare terms:** compare up to 5 brands or products with each other (who leads, who grows, when and where).
+- **Compare terms:** compare up to 5 terms with each other (who leads, who grows, when and where). They can be any terms, related in meaning or not: brands, products, competitors, themes or concepts.
 
 ## Which path?
 
@@ -28,7 +31,7 @@ Six analysis workbooks (one per Google Trends CSV) and a synthesis workbook that
 | [Queries_Rising.xlsm](workbooks/Example/Term/Queries_Rising.xlsm) | Queries | Related queries, Rising list | [Queries](guides/Guide_Queries.md) | [Queries](reference/Reference_Queries.md) |
 | [Market_Study_Synthesis_Google_Trends.xlsm](workbooks/Example/Term/Market_Study_Synthesis_Google_Trends.xlsm) | Synthesis | Collection of the 6 workbooks and overall reflection (market profile, cross-checks, ideas, limitations) | [Synthesis](guides/Guide_Synthesis.md) | [Synthesis](reference/Reference_Synthesis.md) |
 
-The [study guide](STUDY_GUIDE.md) guides the whole study (period, extraction, workbooks, report and quality criteria) and [CONCLUSIONS_QUESTIONS.md](CONCLUSIONS_QUESTIONS.md) lists the questions in each Conclusions sheet.
+The [study guide](STUDY_GUIDE.md) guides the whole study (period, extraction, workbooks, report and quality criteria) and [QUESTIONS.md](QUESTIONS.md) lists the questions in each Conclusions sheet.
 
 ## Path 2. Compare terms
 
@@ -61,7 +64,7 @@ Each analysis workbook imports the CSV with a button in the Start sheet, calcula
 | [workbooks/Blank](workbooks/Blank) | The 7 workbooks of Path 1 with no data, to start a new study; Timeline and Region also serve for a comparison (with macros) |
 | [guides](guides) | Step-by-step guides: one per workbook type, the synthesis and the comparison |
 | [reference](reference) | One reference per workbook type: all the sheets, columns, indicators and lists |
-| [CONCLUSIONS_QUESTIONS.md](CONCLUSIONS_QUESTIONS.md) | The questions in each workbook's Conclusions sheet, with the row where they are answered |
+| [QUESTIONS.md](QUESTIONS.md) | The 33 questions the workbooks help you answer, by type of analysis |
 | [LICENSE](LICENSE) | MIT licence |
 
 ## Requirements
